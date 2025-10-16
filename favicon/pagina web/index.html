@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+  <h1>¡Hola, mundo!</h1>
+  <button>Un boton aburrido</button>
+  <button>Un botón aburrido</button>
+    <button class="btn btn-primary">Un botón increíble</button>
+    <button class="btn btn-success">¡Otro más!</button>
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Colonial</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="logo.png" href="favicon.png">
+
+  <!-- Estilos CSS -->
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f0e6; /* Fondo beige estilo cafetería */
+      color: #333;
+    }
+    header {
+      background: #5d4037; /* Marrón oscuro */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background: #3e2723;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffcc80;
+    }
+    section {
+      margin: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #6d4c41;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border-radius: 12px;
+    }
+    .logo {
+      display: block;
+      margin: 10px auto;
+      width: 180px;
+    }
+    footer {
+      background: #3e2723;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>☕ Café Colonial</h1>
+    <p>Un rincón cultural en el corazón de León</p>
+  </header>
+
+  <!-- Menú de navegación -->
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="formulario.html">Formulario</a>
+    <a href="carta.html">Carta de Presentación</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <!-- Sección Logo -->
+  <section>
+    <h2>Nuestro Logo</h2>
+    <img src="imagenes/logo.png" alt="Logo Café Colonial" class="logo">
+    <p>El logo representa una taza de café con un volcán en el vapor, símbolo de tradición y fuerza cultural.</p>
+  </section>
+
+  <!-- Sección Identidad -->
+  <section>
+    <h2>Identidad del negocio</h2>
+    <p><b>Nombre:</b> Café Colonial</p>
+    <p><b>Actividad:</b> Cafetería temática que combina café de especialidad con arte y cultura.</p>
+    <p><b>Diferencia:</b> Espacios culturales, música en vivo y ambiente inspirado en la historia colonial de León.</p>
+  </section>
+
+  <!-- Sección Misión y Visión -->
+  <section>
+    <h2>Misión y Visión</h2>
+    <p><b>Misión:</b> Ofrecer café de calidad cultivado en Nicaragua en un espacio cultural que rescate tradiciones y arte local.</p>
+    <p><b>Visión:</b> Convertirse en la cafetería cultural más reconocida de León en 5 años.</p>
+  </section>
+
+    <!-- Sección de Café Empacado -->
+  <section>
+    <h2>🛍️ Café Empacado para Llevar</h2>
+    <p>Disfruta del sabor de Café Colonial en casa. Contamos con granos seleccionados, tostados artesanalmente y empacados con amor en León, Nicaragua.</p>
+
+    <div class="row text-center">
+      <!-- Producto 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="imagenes/pexels-rodrigo-ortega-2044210904-30131922.jpg" class="" alt="Café Tradicional">
+          <div class="card-body">
+            <h5 class="card-title">Café Tradicional</h5>
+            <p class="card-text">Tueste medio, aroma intenso y sabor equilibrado. Ideal para cualquier hora.</p>
+            <p><b>Presentación:</b> 250g / 500g</p>
+            <p><b>Precio:</b> C$120 / C$220</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="imagenes/French-Vanilla-Coffee-website-7419-2000x1000.avif" class="" alt="Café con Vainilla">
+          <div class="card-body">
+            <h5 class="card-title">Café con Vainilla</h5>
+            <p class="card-text">Granos con esencia natural de vainilla, sabor suave y dulce aroma.</p>
+            <p><b>Presentación:</b> 250g / 500g</p>
+            <p><b>Precio:</b> C$130 / C$240</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="imagenes/31440e7583630c52d777b53488ef2401.avif" class="card-img-top" alt="Café con Chocolate">
+          <div class="card-body">
+            <h5 class="card-title">Café con Chocolate</h5>
+            <p class="card-text">Tueste oscuro con notas de cacao, perfecto para los amantes del café fuerte.</p>
+            <p><b>Presentación:</b> 250g / 500g</p>
+            <p><b>Precio:</b> C$140 / C$250</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </sectio
+
+  <!-- Sección del Menú -->
+  <section>
+    <h2>🍽️ Nuestro Menú</h2>
+    <p>Disfruta de nuestra amplia variedad de bebidas, postres y acompañamientos preparados con ingredientes frescos y locales.</p>
+
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="imagenes/Cafe_au_lait.jpg" class="card-img-top" alt="Café Latte">
+          <div class="card-body">
+            <h5 class="card-title">Café Latte</h5>
+            <p class="card-text">Suave combinación de leche vaporizada y espresso.</p>
+            <p><b>C$65</b></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="imagenes/Cappuccino_PeB.jpg" class="card-img-top" alt="Capuchino">
+          <div class="card-body">
+            <h5 class="card-title">Capuchino Clásico</h5>
+            <p class="card-text">Espuma cremosa, con toque de cacao y canela.</p>
+            <p><b>C$60</b></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="imagenes/d1d59ba7da4f07af4c9a8b051faab01f.jpg" class="card-img-top" alt="Cheesecake">
+          <div class="card-body">
+            <h5 class="card-title">Cheesecake de Café</h5>
+            <p class="card-text">Delicioso postre artesanal con esencia de espresso.</p>
+            <p><b>C$85</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Sección de Promociones -->
+  <section>
+    <h2>💸 Promociones Especiales</h2>
+    <p>¡Ven a disfrutar de nuestras ofertas limitadas y combos especiales del mes!</p>
+
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card border-success">
+          <div class="card-body">
+            <h5 class="card-title text-success">Combo Mañanero</h5>
+            <p class="card-text">Café Americano + Pan con Mantequilla o Gallo Pinto</p>
+            <p><b>C$70</b></p>
+            <span class="badge bg-success">Disponible 7:00 a.m. - 11:00 a.m.</span>
+            <img src="imagenes/istockphoto-539149327-170667a.jpg" alt=""  width="300">
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card border-warning">
+          <div class="card-body">
+            <h5 class="card-title text-warning">Tarde Dulce</h5>
+            <p class="card-text">Capuchino + Postre del día</p>
+            <p><b>C$95</b></p>
+            <span class="badge bg-warning text-dark">De 2:00 p.m. a 6:00 p.m.</span>
+            <img src="imagenes/images (3).jpeg" alt=""  width="300"> 
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card border-danger">
+          <div class="card-body">
+            <h5 class="card-title text-danger">Noche Colonial</h5>
+            <p class="card-text">Mocaccino + Brownie + Música en Vivo </p>
+            <p><b>C$120</b></p>Vivo
+            <span class="badge bg-danger">Viernes y Sábados</span>
+            <img src="imagenes/0e8ef099-95c8-482a-9261-f36d8ccad206.png" alt="Mocaccino + Brownie + Música en Vivo" width="300">
+
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+    <!-- Sección Variedades y Precios del Café -->
+  <section>
+    <h2>☕ Variedades y Precios del Café</h2>
+    <p>En Café Colonial ofrecemos una selección de cafés nicaragüenses de alta calidad. Todos nuestros granos son cultivados con esmero en las montañas del norte del país.</p>
+
+    <table class="table table-striped table-bordered mt-4">
+      <thead class="table-dark">
+        <tr>
+          <th>Variedad</th>
+          <th>Descripción</th>
+          <th>Precio (C$)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Café Americano</td>
+          <td>Suave, clásico y con el auténtico sabor nicaragüense.</td>
+          <td>45</td>
+        </tr>
+        <tr>
+          <td>Capuchino</td>
+          <td>Espuma cremosa con un toque de cacao y canela.</td>
+          <td>60</td>
+        </tr>
+        <tr>
+          <td>Latte</td>
+          <td>Equilibrio perfecto entre leche vaporizada y espresso.</td>
+          <td>65</td>
+        </tr>
+        <tr>
+          <td>Espresso</td>
+          <td>Intenso, aromático y lleno de energía.</td>
+          <td>40</td>
+        </tr>
+        <tr>
+          <td>Mocaccino</td>
+          <td>Combinación deliciosa de chocolate, leche y café.</td>
+          <td>70</td>
+        </tr>
+        <tr>
+          <td>Frappé de Café</td>
+          <td>Refrescante y cremoso, ideal para los días calurosos.</td>
+          <td>75</td>
+        </tr>
+        <tr>
+          <td>Café de la Casa</td>
+          <td>Preparado con receta especial de la casa, sabor único.</td>
+          <td>55</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Sección Ubicación -->
+     <!-- Sección Ubicación del Café -->
+  <section>
+    <h2>📍 Ubicación del Café Colonial</h2>
+    <p>Nos encontramos junto al Estadio Rigoberto López Pérez, en la hermosa ciudad de León, Nicaragua. Un punto de encuentro ideal para disfrutar de un buen café antes o después de un partido.</p>
+    <p><b>Dirección:</b> Contiguo al Estadio Rigoberto López Pérez, León, Nicaragua.</p>
+    <p><b>Horario:</b> Lunes a Domingo — 7:00 a.m. a 9:00 p.m.</p>
+
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.8840137589444!2d-86.87884562531314!3d12.432481087894949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f73d9a1a6e3f9ad%3A0x8a13e42a6b8b4c3e!2sEstadio%20Rigoberto%20L%C3%B3pez%20P%C3%A9rez!5e0!3m2!1ses!2sni!4v1730532912345!5m2!1ses!2sni"
+      width="100%"
+      height="350"
+      style="border:0; border-radius: 12px;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+
+    <h1>Catedral de León, Nicaragua</h1>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.835897206382!2d-86.878325!3d12.435505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f73d9ad71a2d9ff%3A0x7c8e65c9f0c64e4!2sCatedral%20de%20Le%C3%B3n!5e0!3m2!1ses!2sni!4v1632861234567"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+  <h1>Tomas Borges Martínez 1era etapa, León</h1>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1948.2450449065948!2d-86.88506499177564!3d12.417032285733884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f71201efc52a873%3A0x11d1b7e3fb2ce860!2sTomas%20Borges%20Martinez%201era%20etapa%2C%20Le%C3%B3n!5e0!3m2!1ses!2sni!4v1757347278466!5m2!1ses!2sni"
+    width="600" height="450"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+<!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 Café Colonial - Todos los derechos reservados</p>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="container">
+  <div class="row">
+    <div class="col bg-primary text-white">Columna 1</div>
+    <div class="col bg-success text-white">Columna 2</div>
+    <div class="col bg-danger text-white">Columna 3</div>
+
+      <!-- FOOTER -->
+  <footer class="text-white text-center py-3" style="background-color:#3e2723;">
+    <p>Enlaces a proyectos creados en clase:</p>
+    <a href="https://mi-sitio1.com" class="btn btn-outline-light m-1" target="_blank">Proyecto 1</a>
+    <a href="https://mi-sitio2.com" class="btn btn-outline-light m-1" target="_blank">Proyecto 2</a>
+    <a href="https://mi-sitio3.com" class="btn btn-outline-light m-1" target="_blank">Proyecto 3</a>
+    <p class="mt-3">© 2025 Café Colonial - Tradición y Sabor</p>
+  </footer>
+
+
+  </div>
+</div>
+
+  </footer>
+
+</body>
+</html>
+
+  
+
